@@ -1,6 +1,8 @@
-/**
- * @format
- */
+import 'react-native-gesture-handler';
+import { TextEncoder, TextDecoder } from 'text-encoding';
+
+global.TextEncoder = TextEncoder;
+global.TextDecoder = TextDecoder;
 
 import { AppRegistry } from 'react-native';
 import App from './App';
